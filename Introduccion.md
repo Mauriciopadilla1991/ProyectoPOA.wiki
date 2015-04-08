@@ -1,0 +1,3 @@
+"Laberinto City"
+
+En este juego "laberinto City" se enfoca a niños de 4 a 6 años para que el niño desarrolle su aprendizaje sobre las diferentes ciudades y los diferentes aspectos de cada una de las ciudades a través de un laberinto y cada laberinto viene tiene como objetivo identificar a que ciudad debe de ir. el usuario devera ser muy observatorio para poder identificar a donde tiene que dirigirse.
